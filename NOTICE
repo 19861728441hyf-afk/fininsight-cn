@@ -1,0 +1,24 @@
+FinInsight-CN / 财报智评
+========================
+
+This directory is an independent implementation. Its source files are not
+copied from RUC-NLPIR/FinSight. The project is distributed under the MIT
+License in this directory.
+
+Acknowledged research references:
+
+1. RUC-NLPIR/FinSight
+   Repository: https://github.com/RUC-NLPIR/FinSight
+   License in the inspected upstream repository: GNU GPL v3
+   Influence: high-level research pipeline and report-product concepts.
+
+2. AI4Finance-Foundation/FinRobot
+   Repository: https://github.com/AI4Finance-Foundation/FinRobot
+   License: Apache License 2.0
+   Influence: deterministic financial calculation and provenance concepts.
+
+The sibling directory `finsight-ruc-custom` is a separate GPL-3.0 derivative
+and is not part of this MIT-licensed distribution. See
+`docs/OPEN_SOURCE_ATTRIBUTION.md` for the detailed boundary.
+
+Third-party Python dependencies remain under their respective licenses.

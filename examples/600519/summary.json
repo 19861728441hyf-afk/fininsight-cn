@@ -1,0 +1,46 @@
+{
+  "sample": true,
+  "company": "贵州茅台",
+  "symbol": "600519",
+  "period_years": 5,
+  "risk_level": "低",
+  "risk_score": 0,
+  "finding_count": 0,
+  "artifact_status": {
+    "charts": true,
+    "html": true,
+    "pdf": true
+  },
+  "delivery_qa": {
+    "score": 100,
+    "passed": true,
+    "pages": 5,
+    "checks": [
+      {
+        "label": "真实 PDF 文件",
+        "passed": true
+      },
+      {
+        "label": "正式多页版式",
+        "passed": true
+      },
+      {
+        "label": "图表资源完整",
+        "passed": true
+      },
+      {
+        "label": "网页报告可用",
+        "passed": true
+      },
+      {
+        "label": "图题与来源规范",
+        "passed": true
+      },
+      {
+        "label": "页眉页脚与页码",
+        "passed": true
+      }
+    ]
+  },
+  "note": "Generated from public data for demonstration; not investment advice."
+}

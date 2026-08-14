@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>FinInsight · 财报智评工作台</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">F</div>
+        <div><strong>FinInsight</strong><span>财报智评工作台</span></div>
+      </div>
+      <nav>
+        <p class="nav-label">核心工作</p>
+        <button class="nav-item active" data-view="dashboard"><span>⌂</span>工作台</button>
+        <button class="nav-item" data-view="new"><span>＋</span>新建分析</button>
+        <button class="nav-item" data-view="runs"><span>◫</span>分析任务</button>
+        <p class="nav-label">研究资产</p>
+        <button class="nav-item" data-view="reports"><span>▤</span>报告中心</button>
+        <button class="nav-item" data-view="sources"><span>◎</span>数据与设置</button>
+      </nav>
+      <div class="sidebar-foot">
+        <div class="health-dot"></div>
+        <div><strong>研究引擎正常</strong><span>本机私有运行</span></div>
+      </div>
+    </aside>
+    <main class="workspace">
+      <header class="topbar">
+        <div class="breadcrumb" id="breadcrumb">工作台 / 研究概览</div>
+        <div class="top-actions"><span class="date" id="today"></span><button class="ghost-btn" id="refreshBtn">刷新数据</button></div>
+      </header>
+      {% if error %}<div class="boot-error" role="alert">{{ error }}</div>{% endif %}
+      <section class="content" id="content"><div class="page-loading">正在载入研究工作台…</div></section>
+    </main>
+  </div>
+
+  <div class="modal" id="reportModal" aria-hidden="true">
+    <div class="modal-card report-modal-card">
+      <div class="modal-head"><div><strong id="modalTitle">报告预览</strong><span>网页研究报告</span></div><div class="modal-actions"><a class="secondary-btn" id="modalPdf" target="_blank">打开 PDF</a><button class="icon-btn" id="closeModal">×</button></div></div>
+      <iframe id="reportFrame" title="报告预览"></iframe>
+    </div>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
