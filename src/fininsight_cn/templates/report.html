@@ -23,6 +23,28 @@
     @media(max-width:1100px){.cover,.nav,.wrap{margin-left:14px;margin-right:14px}.wrap{padding-left:0;padding-right:0}}
     @media(max-width:760px){.cover{padding:38px 25px}.cover h1{font-size:32px}.hero-grid,.chart-grid{grid-template-columns:1fr}.summary-grid{grid-template-columns:1fr 1fr}.section{padding:22px 18px}.nav{overflow:auto}}
   </style>
+  <style>
+    body{background:#f3f1ec;color:#181716;font-family:"Source Han Sans SC","Microsoft YaHei UI","PingFang SC",sans-serif}
+    .cover{max-width:1080px;margin:30px auto 0;padding:54px 62px 58px;border:1px solid #d5d0c8;border-top:7px solid #9f1d32;border-left-width:1px;background:#fff}
+    .cover h1{font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",serif;font-size:45px;font-weight:720;letter-spacing:-.025em}
+    .brand{font-family:Arial,sans-serif;color:#9f1d32}
+    .meta{gap:22px;border-top-color:#d5d0c8}
+    .nav{max-width:1080px;border-radius:0;padding:13px 24px;background:#fff}
+    .wrap{max-width:1080px}
+    .hero-grid{grid-template-columns:230px 1fr;gap:14px}
+    .score-card,.kpi,.section,.chart,.finding,.evidence,.source,.warning,.empty{border-radius:0}
+    .score-card{border-top-color:#9f1d32}
+    .score{color:#9f1d32}
+    .summary-grid{gap:10px}
+    .kpi{padding:17px}
+    .section{padding:31px 34px;border-top:3px solid #24211f}
+    .section h2,.finding h3{font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",serif}
+    .section h2{font-size:25px;letter-spacing:-.02em}
+    .tag{border-radius:2px}
+    th{background:#f7f5f1}
+    .footer{color:#77716b}
+    @media(max-width:760px){.cover{margin:0;padding:36px 22px 40px}.cover h1{font-size:34px}.nav{margin:0;border-inline:0}.wrap{margin:0;padding:0 14px 48px}.section{padding:22px 18px}.hero-grid{grid-template-columns:1fr}}
+  </style>
 </head>
 <body>
   <header class="cover"><div class="cover-inner"><div class="brand">FININSIGHT · CHINA / FINANCIAL DIAGNOSTICS</div><h1>{{ result.dataset.company.name }}<br><span>财报智评报告</span></h1><div class="meta"><span>股票代码 {{ result.dataset.company.symbol }}</span>{% if result.dataset.company.industry %}<span>{{ result.dataset.company.industry }}</span>{% endif %}<span>分析期间 {{ result.metrics[0].year }}—{{ result.metrics[-1].year }}</span><span>生成时间 {{ result.dataset.fetched_at|replace('T', ' ') }}</span></div><p class="intro">基于公开财务数据的确定性指标计算与异常规则诊断。风险提示用于缩小人工核查范围，不替代审计程序、专业判断或投资决策。</p></div></header>
